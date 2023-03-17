@@ -7,12 +7,14 @@
     打造开源自由高效的开发环境
 </h5>
 
+<hr/>
+
 #### 目录
 
 - [团队守则](wiki/团队守则)
 - [成员职责](wiki/成员职责)
 - [协同工具](wiki/协同工具)
-- [Github issue介绍](wiki/Github issue介绍)
+- [Github-issue介绍](wiki/Github-issue介绍)
 - [正常开发流程](wiki/正常开发流程)
 - [特殊开发流程](wiki/特殊开发流程)
 - [任务记录](wiki/任务记录)
