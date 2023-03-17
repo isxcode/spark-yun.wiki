@@ -11,7 +11,7 @@
 
 #### 目录
 
-- [团队守则](wiki/团队守则)
+- [约法三章](wiki/约法三章)
 - [成员职责](wiki/成员职责)
 - [协同工具](wiki/协同工具)
 - [Github-issue介绍](wiki/Github-issue介绍)
